@@ -1,16 +1,70 @@
-# React + Vite
+# eKart — Full-Stack E-Commerce Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+eKart is a full-stack online shopping platform where customers can browse, search, and filter products with a persistent shopping cart and SSLCommerz online payment, while administrators manage products, orders, and 30-day sales analytics.
 
-Currently, two official plugins are available:
+- **Live Demo:** [e-commerce-frontend-9dce.onrender.com](https://e-commerce-frontend-9dce.onrender.com)
+- **Repository:** [e-commerce-frontend](https://github.com/milon1000000/e-commerce-frontend)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Key Features
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+- **Product Discovery & Filtering:** Real-time keyword search combined with category, brand, and price-range filters.
+- **Shopping Cart & Checkout:** Persistent cart synchronization, atomic stock updates, and SSLCommerz payment gateway integration with server-side validation.
+- **Admin Portal & Analytics:** Multi-image product creation, order and user management, and 30-day sales analytics charts.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- **Frontend:** React, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Payment Gateway:** SSLCommerz
+
+---
+
+## Environment Variables
+
+Create a `.env` file for frontend (and backend if running locally):
+
+```env
+# Frontend (.env)
+VITE_API_URL=http://localhost:5000/api
+
+# Backend (.env)
+PORT=5000
+MONGO_URI=mongodb+srv://username:password@cluster.mongodb.net/ekart_db
+JWT_SECRET=your_jwt_secret
+SSLCOMMERZ_STORE_ID=your_store_id
+SSLCOMMERZ_STORE_PASSWD=your_store_password
+CLIENT_URL=http://localhost:5173
+```
+
+---
+
+## Local Setup
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/milon1000000/e-commerce-frontend.git
+cd e-commerce-frontend
+
+# 2. Install dependencies
+npm install
+
+# 3. Configure environment variables
+# Add .env using the example above
+
+# 4. Start the development server
+npm run dev
+```
+
+---
+
+## Author
+
+**Md. Mahinur Rahman Milon**
+- Portfolio: [milon-protfolio-omega-self.vercel.app](https://milon-protfolio-omega-self.vercel.app/)
+- GitHub: [@milon1000000](https://github.com/milon1000000)
+- LinkedIn: [md-mahinur-rahman-milon](https://www.linkedin.com/in/md-mahinur-rahman-milon-a70748317)
